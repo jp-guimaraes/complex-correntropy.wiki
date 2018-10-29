@@ -1,5 +1,9 @@
 Complex Correntropy is a similarity measure defined as:
 
+$x^y$
+
+$$x^y$$
+
 ![f1]
 
 where ![f2]
